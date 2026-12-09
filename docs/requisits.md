@@ -1,25 +1,27 @@
 # Requisits funcionals de Conduit https://realworld.app.is/
 Autor/a: Valeriu Ciudin <br>
-Parella: Jordi Garrigo <
+Parella: Jordi Garrigo <br>
 Data: 09/12/2026
 ## 1. Perfils d'usuari
 | Perfil | Què has fet | Què ha passat |
 | --- | --- | --- |
-| Visitant | Li he donat like a una publicació | No em deixa i diu que dinc que crear o iniciar sesió |
-| Visitant | Li he donat al titol de una   |  |
-| Visitant | Sense compte  |  |
-| Visitant | Sense compte  |  |
-| Visitant | Sense compte  |  |
+| **Visitant** | He fet *like* a una publicació. | No em deixa i m'indica que he de crear un compte o iniciar sessió. |
+| **Visitant** | He fet clic al títol d'una publicació. | He entrat dins de la publicació. |
+| **Visitant** | He fet clic a *Your feed*. | Em demana que iniciï sessió. |
+| **Visitant** | He fet clic a un *popular tag*. | Es filtren les publicacions i es mostren només les que tenen aquesta etiqueta. |
+| **Visitant** | He fet clic a seguir a una persona. | No em deixa i m'indica que he de crear un compte o iniciar sessió. |
 |  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
 |  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| **Autor** | He creat una publicació. | S'ha creat i publicat correctament. |
+| **Autor** | He editat una publicació. | S'han desat els canvis i s'ha actualitzat la publicació. |
+| **Autor** | He esborrat una publicació. | S'ha eliminat la publicació. |
+| **Autor** | He fet *like* a una publicació. | El botó es posa de color verd i el comptador suma 1. |
+| **Autor** | He escrit un comentari. | S'ha publicat el comentari a la publicació. |
+---
+
 ## 2. Històries d'usuari
 ## 3. Criteris d'acceptació
 ## 4. Prioritats
