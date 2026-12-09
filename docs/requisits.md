@@ -6,7 +6,7 @@ Data: 09/12/2026
 | Perfil | Què has fet | Què ha passat |
 | --- | --- | --- |
 | Visitant | Li he donat like a una publicació | No em deixa i diu que dinc que crear o iniciar sesió |
-| Visitant | Sense compte  |  |
+| Visitant | Li he donat al titol de una   |  |
 | Visitant | Sense compte  |  |
 | Visitant | Sense compte  |  |
 | Visitant | Sense compte  |  |
