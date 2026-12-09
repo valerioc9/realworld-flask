@@ -1,7 +1,7 @@
 # Requisits funcionals de Conduit https://realworld.app.is/
-Autor/a: el teu nom
-Parella: nom del company o companya
-Data: dd/mm/aaaa
+Autor/a: Valeriu Ciudin
+Parella: Jordi Garrigo
+Data: 09/12/2026
 ## 1. Perfils d'usuari
 ## 2. Històries d'usuari
 ## 3. Criteris d'acceptació
